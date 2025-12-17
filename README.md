@@ -2,6 +2,8 @@
 
 ## Intro
 
+https://github.com/Demezy/ZmkCharybdis
+
 This repository offers pre-configured ZMK firmware designed for Wireless Charybdis keyboards, supporting both the ubiquitous QWERTY layout and the optimized Colemak DH layout. You can choose from two configurations:
 
 - Bluetooth and USB
@@ -46,7 +48,7 @@ Follow the steps below to flash the firmware
 - Repeat these steps for all devices.
 - You should now be able to use your keyboard
 
-> [!NOTE]  
+> [!NOTE]
 > If the keyboard halves aren't connecting as expected, try pressing the reset button on both halves at the same time. If that doesn't work, follow the [ZMK Connection Issues](https://zmk.dev/docs/troubleshooting/connection-issues#acquiring-a-reset-uf2) documentation for more troubleshooting steps.
 
 ## Keymaps & Layers
